@@ -1,6 +1,6 @@
 package:
   name: ts-develop
-  version: 0.6.7
+  version: 0.6.8
 
 build:
   noarch: generic
@@ -13,6 +13,7 @@ requirements:
     - aiokafka =0.12
     - aioserial =1.3
     - aiosqlite =0.21
+    - alembic =1.20
     - asgi-lifespan =2
     - authlib
     - astroplan =0.10
